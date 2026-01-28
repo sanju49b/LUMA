@@ -1,0 +1,86 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║     🚀 LUMA FRONTEND - QUICK START GUIDE 🚀               ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+📦 STEP 1: INSTALL DEPENDENCIES
+--------------------------------
+Open terminal in this folder and run:
+
+    npm install
+
+⏱️ This takes 2-3 minutes.
+
+
+🔑 STEP 2: ADD YOUR OPENAI API KEY  
+--------------------------------
+There is no .env file in the repo. Create .env.local in this folder:
+
+1. Copy ENV_TEMPLATE.txt into a new file named .env.local
+
+   (Windows) copy ENV_TEMPLATE.txt .env.local
+   (Mac/Linux) cp ENV_TEMPLATE.txt .env.local
+
+2. Edit .env.local and replace the placeholder with your real key:
+
+   OPENAI_API_KEY=sk-your-real-key-here
+
+
+🚀 STEP 3: RUN THE PROJECT
+--------------------------------
+    npm run dev
+
+Then open: http://localhost:3000
+
+⚠️ If you see "Cannot find module './948.js'" or "middleware-manifest.json" or
+   ".pack.gz" errors:
+   1. Stop any running "npm run dev" (Ctrl+C in that terminal).
+   2. Run once:  npm run dev:fresh
+   3. Wait for "Compiled" and "Ready" before opening the app.
+   (Only run ONE dev server at a time.)
+
+
+✨ WHAT YOU'LL SEE:
+--------------------------------
+1. Cinematic intro sequence (game-like)
+2. Main interface with 5 mission stations
+3. Research Lab (story-driven)
+4. Split Comparison (OpenAI vs LUMA)
+5. High-Stakes Missions (5 scenarios)
+6. Blog section
+7. Playground (test live)
+
+
+📝 NOTES:
+--------------------------------
+- LUMA runs OpenAI + WEPR/EPR detector + policy engine (see ARCHITECTURE.md)
+- Comparison and Playground use POST /api/luma (real pipeline)
+- ENV_TEMPLATE.txt lists all optional env vars; .env.local is gitignored
+
+
+🆘 HAVING ISSUES?
+--------------------------------
+1. Make sure Node.js 18+ is installed
+2. Delete node_modules folder and run npm install again
+3. Check .env.local file exists with your API key
+4. Restart the dev server
+
+🆘 404 on main.js, react-refresh.js, _app.js, _error.js, or favicon.ico?
+--------------------------------
+These usually mean the page was loaded in dev mode but the dev server
+is not running, or the browser is using cached HTML from an old session.
+
+- Development: run "npm run dev" and do a hard refresh (Ctrl+Shift+R
+  or Cmd+Shift+R). Close and reopen the tab if needed.
+- Production: run "npm run build" then "npm run start". Use a fresh
+  tab or clear cache. Don’t use HTML cached from a previous dev run.
+- Favicon: the app uses /icon.svg; any /favicon.ico 404 is harmless
+  unless you add public/favicon.ico.
+
+
+🎉 YOU'RE READY!
+--------------------------------
+Open http://localhost:3000 and enjoy the experience!
+
+For full deployment guide, see DEPLOYMENT.md
